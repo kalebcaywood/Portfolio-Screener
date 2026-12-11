@@ -62,6 +62,7 @@ sections = {
         st.Page("sections/rsa_currency_rates.py", title="Currency & Rates"),
         st.Page("sections/rsa_risk_decomp.py",    title="Risk Decomposition"),
         st.Page("sections/rsa_pacing_reup.py",    title="Pacing & Reup"),
+        st.Page("sections/capital_pacing.py",     title="Capital Pacing"),
     ],
     "Fund Holdings": [
         st.Page("sections/fund_holdings.py", title="Holdings Analyzer"),
